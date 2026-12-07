@@ -17,6 +17,7 @@ A mobile food delivery application built with React Native.
 
 | Project | Website |
 | :--- | :--- |
+| SuuqPlus | [Live Demo](https://suuqplus-web.netlify.app/) |
 | Mustaqabal Dev | [Live Demo](https://mustaqabal-dev-6nss.vercel.app/) |
 | MovieApp | [Live Demo](https://projectmovieappjs.netlify.app/) |
 | Lafweyn | [Live Demo](https://final-project-js-lafweyn.netlify.app/) |
