@@ -1,24 +1,46 @@
-# Mahdi Iltireh
+<h1 align="center">Mahdi Iltireh</h1>
 
-Full-Stack Developer · AI Engineering
+<p align="center">
+  Full-Stack Developer · AI Engineering
+</p>
 
-Building web, mobile, and AI-powered applications with a focus on simplicity, reliability, and maintainability.
+<p align="center">
+  I build web, mobile, and AI-powered applications<br>
+  with a focus on simplicity, reliability, and maintainability.
+</p>
+
+---
 
 ### Selected Work
 
 **[Milicsi AI](https://github.com/MahdiDevSo/milicsi-ai)**  
-AI workspace for chat, image generation, and image editing.
+An AI workspace for chat, image generation, and image editing.
 
 **[Food Delivery App](https://github.com/MahdiDevSo/food-delivery-app)**  
-Mobile food delivery application built with React Native.
+A mobile food delivery app built with React Native.
+
+---
 
 ### Live Demos
 
-[Mustaqabal Dev](https://mustaqabal-dev-6nss.vercel.app/) · [MovieApp](https://projectmovieappjs.netlify.app/) · [Lafweyn](https://final-project-js-lafweyn.netlify.app/) · [DevTask Manager](https://devtask-manger.netlify.app/)
+| Project | Link |
+| :-- | :-- |
+| Mustaqabal Dev | [mustaqabal-dev-6nss.vercel.app](https://mustaqabal-dev-6nss.vercel.app/) |
+| MovieApp | [projectmovieappjs.netlify.app](https://projectmovieappjs.netlify.app/) |
+| Lafweyn | [final-project-js-lafweyn.netlify.app](https://final-project-js-lafweyn.netlify.app/) |
+| DevTask Manager | [devtask-manger.netlify.app](https://devtask-manger.netlify.app/) |
+
+---
 
 ### Tech Stack
 
-TypeScript, JavaScript, Python, Next.js, React, React Native, Node.js, PostgreSQL, MongoDB, AI SDK.
+**Languages** TypeScript, JavaScript, Python  
+**Frontend** React, Next.js, React Native  
+**Backend** Node.js  
+**Databases** PostgreSQL, MongoDB  
+**AI** AI SDK
+
+---
 
 ### Current Focus
 
@@ -26,4 +48,6 @@ AI agents, workflow orchestration, backend architecture, and building reliable s
 
 ---
 
-[Explore my repositories](https://github.com/MahdiDevSo?tab=repositories)
+<p align="center">
+  <a href="https://github.com/MahdiDevSo?tab=repositories">Explore my repositories →</a>
+</p>
