@@ -1,15 +1,29 @@
-## Mahdi Iltireh
+# Mahdi Iltireh
 
-Full-stack developer focused on software and AI engineering.
+Full-Stack Developer · AI Engineering
 
-I build web applications and AI-powered systems using TypeScript, Next.js, Node.js, and Python. I'm interested in backend architecture, AI agents, and building software that solves real problems.
+Building web, mobile, and AI-powered applications with a focus on simplicity, reliability, and maintainability.
 
-### What I'm building
+### Selected Work
 
-**Milicsi AI** · An AI workspace for conversations, image generation, and image editing.
+**[Milicsi AI](https://github.com/MahdiDevSo/milicsi-ai)**  
+AI workspace for chat, image generation, and image editing.
 
-**Heelan Academy** · An e-learning platform designed for Somali learners.
+**[Food Delivery App](https://github.com/MahdiDevSo/food-delivery-app)**  
+Mobile food delivery application built with React Native.
 
-Currently exploring AI agents, tool calling, and event-driven systems.
+### Live Demos
+
+[Mustaqabal Dev](https://mustaqabal-dev-6nss.vercel.app/) · [MovieApp](https://projectmovieappjs.netlify.app/) · [Lafweyn](https://final-project-js-lafweyn.netlify.app/) · [DevTask Manager](https://devtask-manger.netlify.app/)
+
+### Tech Stack
+
+TypeScript, JavaScript, Python, Next.js, React, React Native, Node.js, PostgreSQL, MongoDB, AI SDK.
+
+### Current Focus
+
+AI agents, workflow orchestration, backend architecture, and building reliable software systems.
+
+---
 
 [Explore my repositories](https://github.com/MahdiDevSo?tab=repositories)
