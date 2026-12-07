@@ -32,7 +32,7 @@ A mobile food delivery application built with React Native.
 **ORM & ODM:** Drizzle ORM, Mongoose  
 **AI Engineering:** AI SDK  
 **Testing:** Vitest, Playwright  
-**DevOps:** Git, GitHub Actions, Vercel
+**Tools & Deployment:** Git, GitHub Actions, Vercel
 
 ### Current Focus
 
