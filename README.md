@@ -1,16 +1,9 @@
 
-<h1 align="center">Mahdi Iltireh</h1>
+# Mahdi Iltireh
 
-<p align="center">
-  Full-Stack Developer · AI Engineering
-</p>
+Full-Stack Developer · AI Engineering
 
-<p align="center">
-  I build web, mobile, and AI-powered applications
-  with a focus on simplicity, reliability, and maintainability.
-</p>
-
----
+I build web, mobile, and AI-powered applications with a focus on simplicity, reliability, and maintainability.
 
 ### Selected Work
 
@@ -24,10 +17,10 @@ A mobile food delivery application built with React Native.
 
 | Project | Website |
 | :--- | :--- |
-| Mustaqabal Dev | [Visit site](https://mustaqabal-dev-6nss.vercel.app/) |
-| MovieApp | [Visit site](https://projectmovieappjs.netlify.app/) |
-| Lafweyn | [Visit site](https://final-project-js-lafweyn.netlify.app/) |
-| DevTask Manager | [Visit site](https://devtask-manger.netlify.app/) |
+| Mustaqabal Dev | [Live Demo](https://mustaqabal-dev-6nss.vercel.app/) |
+| MovieApp | [Live Demo](https://projectmovieappjs.netlify.app/) |
+| Lafweyn | [Live Demo](https://final-project-js-lafweyn.netlify.app/) |
+| DevTask Manager | [Live Demo](https://devtask-manger.netlify.app/) |
 
 ### Tech Stack
 
@@ -36,18 +29,15 @@ A mobile food delivery application built with React Native.
 **Mobile:** React Native  
 **Backend:** Node.js, Express.js  
 **Databases:** PostgreSQL, MongoDB  
+**ORM & ODM:** Drizzle ORM, Mongoose  
 **AI Engineering:** AI SDK  
-**Tools:** Git, GitHub, Vitest, Playwright
+**Testing:** Vitest, Playwright  
+**DevOps:** Git, GitHub Actions, Vercel
 
 ### Current Focus
 
-AI agents, workflow orchestration, backend architecture,
-and building reliable software systems.
+AI agents, workflow orchestration, event-driven architecture, and reliable backend systems.
 
 ---
 
-<p align="center">
-  <a href="https://github.com/MahdiDevSo?tab=repositories">
-    Explore my repositories →
-  </a>
-</p>
+[Explore my repositories](https://github.com/MahdiDevSo?tab=repositories)
